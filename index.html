@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Prancheta.html</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">   
+  <title>Prancheta de Comunicação com Imagens</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #4169E1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .botao {
+      width: 140px;
+      height: 160px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #8A2BE2;
+      border: none;
+      border-radius: 15px;
+      padding: 10px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .botao:hover {
+      transform: scale(1.05);
+      background-color: ##8A2BE2;
+    }
+
+    .botao img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    .legenda {
+      font-size: 16px;
+      color: white;
+      text-align: center;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  
+  <button class="voltar" onclick="window.location.href='https://codepen.io/Luciano-Junior-the-vuer/pen/yyewREV'">
+  ⬅ Voltar ao Início
+</button>
+
+<style>
+  .voltar {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px;
+    background-color: #ffd60a;
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .voltar:hover {
+    background-color: #ffea00;
+  }
+</style>
+
+  <button class="botao" onclick="falar('Oi')">
+    <img src="https://images.pexels.com/photos/5063095/pexels-photo-5063095.jpeg" alt="Oi">
+    <div class="legenda">Oi</div>
+  </button>
+
+  <button class="botao" onclick="falar('Eu quero')">
+    <img src="https://images.pexels.com/photos/255527/pexels-photo-255527.jpeg" alt="Quero">
+    <div class="legenda">Eu quero</div>
+  </button>
+
+  <button class="botao" onclick="falar('Água')">
+    <img src="https://images.pexels.com/photos/416528/pexels-photo-416528.jpeg" alt="Água">
+    <div class="legenda">Água</div>
+  </button>
+
+  <button class="botao" onclick="falar('Estou feliz')">
+    <img src="https://cdn-icons-png.flaticon.com/512/742/742751.png" alt="Feliz">
+    <div class="legenda">Estou feliz</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Eu não quero')">
+    <img src="https://images.pexels.com/photos/4830653/pexels-photo-4830653.jpeg" alt="Quero">
+    <div class="legenda">Eu não quero</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Estou triste')">
+    <img src="https://images.pexels.com/photos/256657/pexels-photo-256657.jpeg" alt="Triste">
+    <div class="legenda">Estou Triste</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Estou Irritado')">
+    <img src="https://images.pexels.com/photos/3812721/pexels-photo-3812721.jpeg" alt="Irritado">
+    <div class="legenda">Estou Irritado</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Não Entendi')">
+    <img src="https://images.pexels.com/photos/8346921/pexels-photo-8346921.jpeg" alt="Entendi">
+    <div class="legenda">Não Entendi</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Comer')">
+    <img src="https://images.pexels.com/photos/1153370/pexels-photo-1153370.jpeg" alt="Comer">
+    <div class="legenda"> Comer </div>
+  </button>
+  
+  <button class="botao" onclick="falar('Estudar')">
+    <img src="https://images.pexels.com/photos/1925536/pexels-photo-1925536.jpeg" alt="Estudar">
+    <div class="legenda"> Estudar </div>
+  </button>
+  
+  <button class="botao" onclick="falar('Tomar Banho')">
+    <img src="https://images.pexels.com/photos/4194865/pexels-photo-4194865.jpeg" alt="Banho">
+    <div class="legenda">Tomar banho</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Ler')">
+    <img src="https://images.pexels.com/photos/1472856/pexels-photo-1472856.jpeg" alt="Ler">
+    <div class="legenda">Ler</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Brincar')">
+    <img src="https://images.pexels.com/photos/7156357/pexels-photo-7156357.jpeg" alt="Brincar">
+    <div class="legenda">Brincar</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Dormir')">
+    <img src="https://images.pexels.com/photos/7505185/pexels-photo-7505185.jpeg" alt="Dormir">
+    <div class="legenda">Dormir</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Dor de barriga')">
+    <img src="https://images.pexels.com/photos/7298905/pexels-photo-7298905.jpeg" alt="Barriga">
+    <div class="legenda">Dor de barriga</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Assistir TV')">
+    <img src="https://images.pexels.com/photos/3721597/pexels-photo-3721597.jpeg" alt="TV">
+    <div class="legenda">Assistir TV</div>
+  </button>
+
+  <button class="botao" onclick="falar('Jogar')">
+    <img src="https://images.pexels.com/photos/371924/pexels-photo-371924.jpeg" alt="Jogar">
+    <div class="legenda">jogar</div>
+  </button>
+  
+  <button class="botao" onclick="falar('Correr')">
+    <img src="https://images.pexels.com/photos/1390403/pexels-photo-1390403.jpeg" alt="Correr">
+    <div class="legenda">Correr</div>
+  </button>
+
+  
+  <script>
+    function falar(texto) {
+      const synth = window.speechSynthesis;
+      const utter = new SpeechSynthesisUtterance(texto);
+      utter.lang = "pt-BR";
+      synth.speak(utter);
+    }
+  </script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
